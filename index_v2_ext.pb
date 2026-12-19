@@ -1,4 +1,4 @@
- �)H^�K�I(VLp"�w��aS&�H��rI�9y�
+ ����:��[=��+5��P=c�c��|�C���<\��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1921,10 +1921,7 @@ force_paidp�
 force_paidp�
 io.github.o_o1112.bandlevel腕上水平仪	quick_app"O-O1112*-astrobox-resource-io-github-o_o1112-bandlevel2c49c838:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	水平仪J测量工具J小米手环9ProJ极简RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-979808744800相册表盘 Cupertino	watchface"	hrsthrt74*cupertino-wf-for-astrobox2cb9a54b:media/icon.pngBmedia/cover.pngJ相册表盘J	自定义J跳转J表盘J苹果JiOSJ拟物J复刻J还原J蓝牙J经典RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6b
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.wristelem.band腕素	quick_app"
 Wildchiken*WristElem_AstroBox_Release25800399:media/icon.pngBmedia/cover.pngJ离线J免费J化学J物理J学习J元素周期表RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
 io.github.o_o1112.bandcalc极简计算器	quick_app"O-O1112*,astrobox-resource-io-github-o_o1112-bandcalc23c16a8f:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	计算器J科学计算J极简J小米手环9ProRxiaomiZxmrw5Z
@@ -3971,7 +3968,7 @@ force_paidp�
 com.linote.mu300band.lite网络面板	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite2e32b7ea:media/1000037337.pngBmedia/1000037475.pngJ网络J流量J信号JopenwrtJ看板Jf50RxiaomiZxmb9Zxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha269eb1b0:media/icon.pngB/media/bbf11867-95ea-48e2-924b-22e90da46442.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsJ	蜃晞芒RxiaomiZxmb10pZxmb9pZxmrw5Z
+com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha21e585e6:media/icon.pngB/media/bbf11867-95ea-48e2-924b-22e90da46442.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsJ	蜃晞芒RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb11Zxmb9Zxmb10Zxmb11nfcZxmb10nfcb
 force_paidp�
@@ -4007,4 +4004,9 @@ xmws4xringZxmws4Zxmws541Zxmws5Zxmrw6Z
 xmrw5xringZxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9Zxmb9pp�
 979801230201喵伴表盘	watchface"
 jianding24*"miaoban-watchface-astrobox-release22f6a775:media/icon.pngBmedia/cover.jpgJ喵伴J免费J小猫J互动J天气J压力J专注J任务J应用联动RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmrw5Z
-xmrw5xringZxmrw6Zxmb11Zxmb11nfcp
+xmrw5xringZxmrw6Zxmb11Zxmb11nfcp�
+979808744800相册表盘 Cupertino	watchface"	hrsthrt74*cupertino-wf-for-astrobox2276477d:media/icon.pngBmedia/cover.pngJ相册表盘J	自定义J跳转J表盘J苹果JiOSJ拟物J复刻J还原J蓝牙J经典J74RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6b
+force_paidp�
+com.meihualu.xujing墟境	quick_app"	YHY110926*111132cadbf4a:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
+force_paidp
